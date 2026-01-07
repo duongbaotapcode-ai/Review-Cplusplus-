@@ -153,26 +153,48 @@ int main(){
 
     //               *** Bai 6: BRT khoang cach ngan nhat cua 2 thi tran
 
-    int n; cin >> n;
-    int a[n];
-    for( int i = 0; i < n; i++){
-        cin >> a[i];
-    }
-    int min_val = 1e7;
-    int dem = 0;
-    for( int i = 0; i < n ; i++){
-        for( int j = i + 1; j < n; j++){
-            int kc = 0;
-            kc = ( abs(a[j] - a[i]));
-            if( kc < min_val ){
-                min_val = kc;
-                dem = 1;
-            }
-            else if( kc == min_val){
-                ++dem;
-            }
+    // C1: co ban
+    // int n; cin >> n;
+    // int a[n];
+    // for( int i = 0; i < n; i++){
+    //     cin >> a[i];
+    // }
+    // int min_val = 1e7;
+    // int dem = 0;
+    // for( int i = 0; i < n ; i++){
+    //     for( int j = i + 1; j < n; j++){
+    //         int kc = 0;
+    //         kc = ( abs(a[j] - a[i]));
+    //         if( kc < min_val ){
+    //             min_val = kc;
+    //             dem = 1;
+    //         }
+    //         else if( kc == min_val){
+    //             ++dem;
+    //         }
 
-        }
-    }
-    cout << min_val << " " << dem << " ";
+    //     }
+    // }
+    // cout << min_val << " " << dem << " ";
+
+    // C2: nang cao
+    // int n; cin >> n;
+    // int a[n];
+    // for( int i = 0; i < n; i++){
+    //     cin >> a[i];
+    // }
+    // sort(a, a+n); // sort giup sap xep theo thu tu tang dan
+    // int ans = 2e9 + 5; // an toan nhat 
+    // int dem = 0;
+    // for( int i = 1; i < n; i++){
+    //     int kc = a[i] - a[i - 1];
+    //     if( kc < ans){
+    //         ans = kc;
+    //         dem = 1;
+    //     }
+    //     else if( kc == ans){
+    //         ++dem;
+    //     }
+    // }
+    // cout << ans << " " << dem;
 }
