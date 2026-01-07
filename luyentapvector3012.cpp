@@ -178,23 +178,23 @@ int main(){
     // cout << min_val << " " << dem << " ";
 
     // C2: nang cao
-    // int n; cin >> n;
-    // int a[n];
-    // for( int i = 0; i < n; i++){
-    //     cin >> a[i];
-    // }
-    // sort(a, a+n); // sort giup sap xep theo thu tu tang dan
-    // int ans = 2e9 + 5; // an toan nhat 
-    // int dem = 0;
-    // for( int i = 1; i < n; i++){
-    //     int kc = a[i] - a[i - 1];
-    //     if( kc < ans){
-    //         ans = kc;
-    //         dem = 1;
-    //     }
-    //     else if( kc == ans){
-    //         ++dem;
-    //     }
-    // }
-    // cout << ans << " " << dem;
+    int n; cin >> n;
+    int a[n];
+    for( int i = 0; i < n; i++){
+        cin >> a[i];
+    }
+    sort(a, a+n); // sort giup sap xep theo thu tu tang dan
+    int ans = 2e9 + 5; // an toan nhat 
+    int dem = 0;
+    for( int i = 1; i < n; i++){
+        int kc = a[i] - a[i - 1];
+        if( kc < ans){
+            ans = kc;
+            dem = 1;
+        }
+        else if( kc == ans){
+            ++dem;
+        }
+    }
+    cout << ans << " " << dem;
 }
